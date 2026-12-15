@@ -4,11 +4,11 @@
   "note": "本索引仅记录本次交付的文件及其 SHA-256。各项测试可能在不同阶段或版本完成，测试时间、版本和范围以各报告及验收记录为准。",
   "sha256": {
     "offline": {
-      "珞珈漫游·校园版3.0.html": "39d1c8f9b7d7c7a01e1c284918a96ab6a14d2d65c9dd78042f22e929505cc1da"
+      "珞珈漫游·校园版3.0.html": "18c2c95538bbeec8be1f64a05764e37edf28d23a4b59c47b74c8ce6806e52f6b"
     },
     "website": {
-      "assets/index-UeLNEuit.js": "ed8d13dfe35474b4449256b71782c808c3d7424944e1931074bce58a44506ed2",
-      "index.html": "1c190e3fb1e360b08d482fdf68c52eb41c4726bddb92e7f2c0aa8ed1324a9e02"
+      "assets/index-D8MXsX3e.js": "b5044a7e598e58b8632c22f7ed714956f3810f435f76fc497831c9fddb89c2b9",
+      "index.html": "cb809735001ebf5db491b144743042fce9c6760798b3225ef0023cde8b830f09"
     },
     "reports": {
       "reports/all-routes.json": "59dc63180f541047f72599e17f74f3a7cddc1cc500cf0f5496d11ca7375c87b3",
@@ -21,11 +21,12 @@
       "reports/faults-worker.json": "0af9d9b215916dd87664c54969b2b67969014268d6d24a557fe4986876471182",
       "reports/faults.json": "2dcbeabf030f7746ddf0d85408c815fe52d91c5d2354422642d0dbfee12e51f3",
       "reports/guide.json": "4deb909470a8a0c5dc5022bb3831e721ab62592b6252e6f28ca3e63ef7e026bc",
-      "reports/guiyuan-check.json": "8b7deb5df1d03d1c1e7db77456218a9bcde2cd975f782b8f2bbb0a38f5268303",
+      "reports/guiyuan-check.json": "cd4b58bb5488dfe5e1063283a4de0239f5f49270889e644da8b357f6699c3063",
       "reports/interface-offline.json": "38f87dfa266a014da23078e8ae151bca19421869c1d04089367ca05d6bd98dd4",
       "reports/interface-site.json": "c0ffe552a7b64667b83f017dd5f0ccea0ee34a8c6964c51ec8936057013f9de7",
+      "reports/live-publication-2026-12-15.json": "5b047c97167385179b8519c344a3475947528d2533ab12f8ba2554bf65f98158",
       "reports/public-iteration-2026-12-15.json": "fb1a333ea0662e10682fa47af115f0bfb461012b49bdbef0511b0f10411021d3",
-      "reports/spring-browser.json": "11561ddf45850c647edf153ad21b75a9fce3093f32366ee42dd96ff92cae1978",
+      "reports/spring-browser.json": "b38391e187ffa1d51a24212b7c81fe03d530f41821b3292fd2dfefdbe9571436",
       "reports/spring-checks.json": "75e9de4e955e88377348b97993748f4d8c45c218b09171cb4fab29d4be6ee8b5",
       "reports/startup.json": "23b33c37e4f8fd338317fe936cf10f61109fdfcb07be2dbd5c8272ead79401fc",
       "reports/streaming-desktop-15min.json": "ec037fb87efc5f183090027100e1fb29714e5ee803cbe1b32c73f05fcfd8dfe7",
@@ -33,8 +34,8 @@
       "reports/streaming-desktop.json": "71ca0594f5d93009c0fb05854104f08b37bb1ce13aa631a99a98318c0ebd5539",
       "reports/streaming-touch.json": "a78d38fe5391417997a3f146897f4da57d8498d52fb9531ee863d4994da15571",
       "reports/terrain-arrival.json": "aa187ba85ef9e7f2d681745e8b501ae9885b9d259fa0aa703e01a2680947c370",
-      "reports/terrain-check.json": "4958c2460e462ca920744485ccf11e22dac3e32bb44b87d16b85beedfd3407ff",
-      "reports/terrain-pack.json": "3254b855e75c478c9177558c826ef8bc31e8318e899a6e58c288d3d7a758971e",
+      "reports/terrain-check.json": "c16f52cea3e728b2284986b51b4421429998955755696cb4fc45f017d1f2e28c",
+      "reports/terrain-pack.json": "efbc5a302ccdf21a98b038d9548408e4e7263cee5f803b2754470e622dbcf421",
       "reports/terrain-transfer.json": "057f162d7776e784951af0f0d7789dbf3a80e1376fd4dc08e79fe21d7f49dbb3",
       "reports/trails.json": "4b76ed8c139cdc77516bc796101796c47f9013712a0b9037e9bc40cd835017d9"
     }

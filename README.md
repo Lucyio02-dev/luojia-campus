@@ -25,7 +25,7 @@
 
 ## 公网体验
 
-公开演示站点和导览视频单独发布。查看本次春季更新请优先打开本地预览或随附的离线 HTML。
+从万林艺术博物馆旁的落英湖开始漫游，可选[俯瞰湖面](https://lucyio02-dev.github.io/luojia-campus/?view=museum&look=lake)或[北岸步行](https://lucyio02-dev.github.io/luojia-campus/?view=museum&look=lake&walk=1)。
 
 - [打开标准画质漫游](https://lucyio02-dev.github.io/luojia-campus/?mode=balanced) 或用 [手机横屏入口](https://lucyio02-dev.github.io/luojia-campus/?landscape=1&mode=balanced) 直接横屏进入。
 - 手机竖屏时，点右上角「横屏」，将手机顶部转向左侧。浏览器不能自动旋转时，网页会在屏幕内旋转画面和控件。点击「退出横屏」即可恢复跟随设备方向。横竖切换期间，自动导览会继续播放。
