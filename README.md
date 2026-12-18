@@ -29,7 +29,7 @@
 
 - [打开标准画质漫游](https://lucyio02-dev.github.io/luojia-campus/?mode=balanced) 或用 [手机横屏入口](https://lucyio02-dev.github.io/luojia-campus/?landscape=1&mode=balanced) 直接横屏进入。
 - 手机竖屏时，点右上角「横屏」，将手机顶部转向左侧。浏览器不能自动旋转时，网页会在屏幕内旋转画面和控件。点击「退出横屏」即可恢复跟随设备方向。横竖切换期间，自动导览会继续播放。
-- [观看 1080p 自动导览](https://lucyio02-dev.github.io/luojia-campus/tour/)。播放页中的「横屏播放」可在竖屏锁定时使用，视频独立加载。
+- [进入 3D 漫游](https://lucyio02-dev.github.io/luojia-campus/tour/)后，点击底部「自动导览」即可沿路线游览，途中可暂停或退出。
 
 ## 打开方式
 
